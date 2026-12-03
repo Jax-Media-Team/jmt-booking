@@ -6,6 +6,7 @@
     { "source": "/ads-team", "destination": "/book.html?type=ads-team" },
     { "source": "/seo-team", "destination": "/book.html?type=seo-team" },
     { "source": "/discovery", "destination": "/book.html?type=discovery" },
+    { "source": "/patrick", "destination": "/book.html?type=patrick" },
     { "source": "/manage", "destination": "/manage.html" }
   ],
   "headers": [

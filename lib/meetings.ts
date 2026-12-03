@@ -230,6 +230,23 @@ export const MEETINGS: Record<string, MeetingType> = {
       NOTES_FIELD_DISCOVERY,
     ],
   },
+
+  'patrick': {
+    ...DEFAULTS,
+    slug: 'patrick',
+    name: 'Quick Chat w/ Patrick',
+    description:
+      'A quick 15-minute call directly with Patrick for anything that does not need the broader team.',
+    longDescription:
+      'A 15-minute 1:1 with Patrick. Good for quick questions, a check-in, or anything that does not need Mike, Alan, or John on the call.',
+    durationMinutes: 15,
+    eventTitle: 'Quick chat w/ {company}',
+    // No additionalFreebusyCalendars, additionalAttendees, or team members on
+    // notifications — intentionally Patrick-only. The baseline freebusy already
+    // covers pcruz@jaxmediateam.com and patrick@cruzline.com via the env var.
+    notificationRecipients: ['pcruz@jaxmediateam.com'],
+    formFields: [NAME_FIELD, EMAIL_FIELD, COMPANY_FIELD, NOTES_FIELD_DISCOVERY],
+  },
 };
 
 export function getMeeting(slug: string): MeetingType | null {
